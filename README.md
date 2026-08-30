@@ -1,9 +1,6 @@
 # game-launcher
 A crude interface to launch a game in Windows
 
->>> PYTHON AND MYSQL INSTALLATION REQUIRED...
->>> EXECUTE GIVEN BELOW CODES AND COMMANDS BEFORE RUNNING THE PROGRAM:
-
 # MYSQL CODE :
 
   CREATE DATABASE game_launcher;
